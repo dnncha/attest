@@ -142,7 +142,7 @@ ol.steps li::before {
   height: 30px;
   border-radius: 50%;
   background: var(--seal);
-  color: #FFFDF8;
+  color: var(--on-ink);
   font-family: "Iowan Old Style", Palatino, Georgia, serif;
   font-weight: 700;
   display: flex;
